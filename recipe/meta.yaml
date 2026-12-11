@@ -3,7 +3,7 @@
 
 package:
   name: r-nnls
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: nnls_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 272f6174cfbab744486f7ec44a516cb5845663b28d38fe0b4d2a924673117fda
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
